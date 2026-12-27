@@ -31,7 +31,7 @@ I build backend systems with Java and Spring Boot — REST APIs, microservices, 
 AI-powered e-commerce platform built as **10 Spring Boot microservices** with **82 REST endpoints**, behind an API Gateway with Eureka service discovery, JWT authentication, Redis caching and Kafka event streaming.
 
 ### 💪 [FitPulse AI](https://github.com/shubhaamm0/fitness-tracker-ai)
-AI-powered fitness tracker with a Java / Spring Boot backend and a React + TypeScript frontend.
+AI-powered fitness tracker built with Java 17, Spring Boot, Spring AI, Spring Security / JWT and MySQL.
 
 ## 📫 Contact
 
